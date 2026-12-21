@@ -2,7 +2,7 @@
 # Builds build/vos-help_<version>_all.deb: the V\OS Help page in /system/data/help (run on the V or any Debian).
 set -e
 cd "$(dirname "$0")"
-ver=${VERSION:-1.0.1-1}
+ver=${VERSION:-1.0.1-2}
 mkdir -p build
 root=$(mktemp -d); trap 'rm -rf "$root"' EXIT; chmod 755 "$root"
 mkdir -p "$root/DEBIAN" "$root/system/data/help"
