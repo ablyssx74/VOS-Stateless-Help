@@ -114,7 +114,7 @@ going back is one boot-menu choice.</p>
 <h2>Apps and bundles</h2>
 <p>An app on the stateless system is a <strong>bundle</strong>: a Debian package (<code>.deb</code>) or a <code>.vosbundle</code> added to the writable layer. The libraries it needs that the image lacks are fetched and added as bundles of their own.</p>
 <h3>Store and Package Manager</h3>
-<p>These two come with V\OS and handle all the apps that are supported on V\OS. They are the place to start: the apps there are generally free of bugs. On the stateless system they use <code>vos-bundle</code> underneath, so installing and removing works as it does on any V\OS. Apps that are built into the image (Wine, for example) are shown as part of the system image.</p>
+<p>These two come with V\OS and handle all the apps that are supported on V\OS. They are the place to start: the apps there are generally free of bugs. On the stateless system they use <code>vos-bundle</code> underneath, so installing and removing works as it does on any V\OS. Apps that are built into the image are shown as part of the system image.</p>
 <h3>Ablyss Package Manager (APM)</h3>
 <p>A separate package manager for current apps that are updated often. Those apps may contain bugs or experimental features, and they enhance V\OS. APM installs and updates them from their GitHub releases after checking each download, shows what changed, opens them and removes them. It uses <code>vos-bundle</code> underneath too.</p>
 <h3>vos-bundle</h3>
@@ -170,7 +170,7 @@ sudo upgrade-system --rollback   # make the other slot the default</code></pre>
 
 <section id="windows">
 <h2>Windows programs</h2>
-<p>V\OS carries its own Wine (<code>/usr/lib/vos-wine</code>) and <strong>HaiWay</strong>, a Wayland window server written for V\OS. Start a program through <code>vos-wine</code>, not <code>wine</code>:</p>
+<p>V\OS has its own Wine (<code>/usr/lib/vos-wine</code>) and <strong>HaiWay</strong>, a Wayland window server written for V\OS. Wine is not part of the system image: the installer offers it as a recommended app (about 84 MB, selected by default), and you can add it later with Ablyss Package Manager. Once it is installed, start a program through <code>vos-wine</code>, not <code>wine</code>:</p>
 <pre><code>vos-wine setup.exe
 vos-wine winecfg
 vos-wine start /unix /path/to/program.exe</code></pre>
