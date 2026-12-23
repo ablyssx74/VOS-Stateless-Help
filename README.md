@@ -1,6 +1,6 @@
-# V\OS Stateless Help
+# Unofficial V\OS Stateless Help
 
-The Help page of the new, stateless [Vitruvian (V\OS)](https://github.com/VitruvianOS/Vitruvian) 0.7: how the system is
+The Help page of the unofficial, stateless [Vitruvian (V\OS)](https://github.com/VitruvianOS/Vitruvian) 0.7: how the system is
 laid out, apps and bundles, upgrades and rollback, the boot menu, what makes it fast, the CPU level the kernel needs and
 what falls back to what, and every command with its flags.
 
